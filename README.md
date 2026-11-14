@@ -184,6 +184,10 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 | Symbl | [Website](https://symbl.ai/) |
 | FMHY | [Website](https://fmhy.net/) |
 | Voicebox | [GitHub](https://github.com/jamiepine/voicebox) |
+|mistral.ai|[web](https://mistral.ai/)|
+|Music|[web](https://fish.audio/)|
+|Video Creation|[web](https://hailuoai.video/)|
+|Music|[web](https://www.udio.com/home)|
 
 ### Learning
 
