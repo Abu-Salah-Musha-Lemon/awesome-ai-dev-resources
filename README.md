@@ -188,6 +188,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 |Music|[web](https://fish.audio/)|
 |Video Creation|[web](https://hailuoai.video/)|
 |Music|[web](https://www.udio.com/home)|
+|OpenCreator|[github](https://github.com/krillinai/OpenCreator)|
 
 ### Learning
 
