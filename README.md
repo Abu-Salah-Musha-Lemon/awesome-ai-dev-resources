@@ -65,6 +65,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 |higgsfield.ai|Learn and get Certificate|[website](https://higgsfield.ai/academy)|
 |Wan2.2|Wan-Video| [github](https://github.com/Wan-Video/Wan2.2)|
 |ltx.io|From films to interactive worlds and physical intelligence, the future runs on LTX. Open to adapt. Efficient at scale. Yours to build on.|[web](https://ltx.io/)|
+|SFX sound| CC0|[github](https://github.com/wyzowl/sfx-kit)|
 
 ## 🧠 Memory & Knowledge Management
 
