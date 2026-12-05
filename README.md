@@ -34,6 +34,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 | Project | Description | Link |
 |---|---|---|
 | UI-TARS Desktop | Desktop AI agent project | [GitHub](https://github.com/bytedance/UI-TARS-desktop) |
+| Orkas | Local-first desktop workspace for coordinating specialist AI agents and local coding tools around project tasks. | [GitHub](https://github.com/Orkas-AI/Orkas) |
 | Dify | Platform for building AI applications and workflows | [GitHub](https://github.com/langgenius/dify) |
 | Browser Use | Browser automation for AI agents | [GitHub](https://github.com/browser-use/browser-use) |
 | Video Use | Video-related tools from the Browser Use team | [GitHub](https://github.com/browser-use/video-use) |
