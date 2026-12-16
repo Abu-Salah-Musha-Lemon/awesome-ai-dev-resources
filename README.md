@@ -99,6 +99,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 | Brusheezy | Photoshop brushes and design assets | [Website](https://www.brusheezy.com/free/photoshop-cc) |
 |elephant-goldfish-model|google elephant-goldfish-model|[Github](https://github.com/google/elephant-goldfish-model)|
 |Studio sateup| lgith  and other element |[web](https://blushtools.com/)|
+|lapin.ciuntucbimstudio.ro|3D on web|[web](https://lapin.ciuntucbimstudio.ro/web/)|
 
 ## 📈 Marketing & Content Creation
 
