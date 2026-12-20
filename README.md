@@ -75,6 +75,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 | Claude Mem | Memory system for Claude workflows | [GitHub](https://github.com/thedotmack/claude-mem) |
 | Knowledge Work Plugins | Knowledge-work plugins | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
 | Mem0 | Memory layer for AI applications | [GitHub](https://github.com/mem0ai/mem0) |
+| ReMynd | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support | [Website](https://remyndai.com/) |
 
 ## 💻 Developer Tools
 
