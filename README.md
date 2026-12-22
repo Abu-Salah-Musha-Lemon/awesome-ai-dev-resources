@@ -100,6 +100,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 |elephant-goldfish-model|google elephant-goldfish-model|[Github](https://github.com/google/elephant-goldfish-model)|
 |Studio sateup| lgith  and other element |[web](https://blushtools.com/)|
 |lapin.ciuntucbimstudio.ro|3D on web|[web](https://lapin.ciuntucbimstudio.ro/web/)|
+|Explainer Video|Explainer Video|[github][https://github.com/doorlessai/explainer-video/tree/main]|
 
 ## 📈 Marketing & Content Creation
 
