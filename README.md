@@ -101,6 +101,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 |Studio sateup| lgith  and other element |[web](https://blushtools.com/)|
 |lapin.ciuntucbimstudio.ro|3D on web|[web](https://lapin.ciuntucbimstudio.ro/web/)|
 |Explainer Video|Explainer Video|[github](https://github.com/doorlessai/explainer-video/tree/main)|
+|Edit docs|Edit docs|[web](https://jellykit.site/)|
 
 ## 📈 Marketing & Content Creation
 
