@@ -84,6 +84,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 | LangChain | Framework for developing LLM applications | [GitHub](https://github.com/langchain-ai/langchain) |
 | Langflow | Visual builder for AI workflows | [GitHub](https://github.com/langflow-ai/langflow) |
 | Open WebUI | Self-hosted AI interface | [GitHub](https://github.com/open-webui/open-webui) |
+| ai-panel | MIT-licensed self-hosted AI API gateway in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing | [GitHub](https://github.com/ai-dashboad/ai-panel) |
 | Aider | AI pair programming in the terminal | [GitHub](https://github.com/Aider-AI/aider) |
 | n8n | Workflow automation platform | [GitHub](https://github.com/n8n-io/n8n) |
 | MarkItDown | Convert files to Markdown | [GitHub](https://github.com/microsoft/markitdown) |
