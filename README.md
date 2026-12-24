@@ -102,6 +102,9 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 |lapin.ciuntucbimstudio.ro|3D on web|[web](https://lapin.ciuntucbimstudio.ro/web/)|
 |Explainer Video|Explainer Video|[github](https://github.com/doorlessai/explainer-video/tree/main)|
 |Edit docs|Edit docs|[web](https://jellykit.site/)|
+|voice to tex tools offline|handy.computer|[Handy](https://handy.computer/)|
+|offline avater|Duix-Avatar|[github](https://github.com/duixcom/Duix-Avatar)|
+|meeting note|meetily|[github](https://github.com/Zackriya-Solutions/meetily)|
 
 ## 📈 Marketing & Content Creation
 
