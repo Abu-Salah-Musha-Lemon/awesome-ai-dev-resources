@@ -241,6 +241,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 | Learn Git Branching | Interactive Git tutorial | [Learn](https://learngitbranching.js.org/) |
 | Bezier Method | Learn Bézier curves | [Play](https://bezier.method.ac/) |
 | ML Visualized | Machine learning visualizations | [Explore](https://ml-visualized.com/index.html) |
+|Browser Game|vibegamer.io/|[web](https://vibegamer.io/)|
 
 ## 🖥️ Command Line
 
