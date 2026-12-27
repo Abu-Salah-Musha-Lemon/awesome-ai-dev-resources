@@ -114,6 +114,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 | AI Marketing Skills | AI marketing skills and workflows | [GitHub](https://github.com/ericosiu/ai-marketing-skills) |
 | Automate Faceless Content | Automation for faceless content creation | [GitHub](https://github.com/cporter202/automate-faceless-content) |
 | RedditVideoMakerBot | Automated Reddit video creation | [GitHub](https://github.com/elebumm/RedditVideoMakerBot) |
+| Sofia MCP | Draft and schedule social posts from an AI assistant via OAuth | [GitHub](https://github.com/badjilounes/sofia-mcp) |
 
 ## 📚 Learning Resources
 
