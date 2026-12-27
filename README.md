@@ -222,6 +222,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 | Resource | Purpose | Link |
 |---|---|---|
 | FreeSewing | Pattern design | [Website](https://freesewing.eu/) |
+| LobbyClip | Short AI duo videos from two photos; paid generation with free photo-layout preview | [Website](https://www.lobbyclip.com/) |
 | Staying | Website / online resource | [Website](https://staying.fun/en) |
 | AutoSprite | Automotive-related online tool | [Website](https://www.autosprite.io/) |
 | ResourceBoy | Design resources | [Website](https://resourceboy.com/) |
