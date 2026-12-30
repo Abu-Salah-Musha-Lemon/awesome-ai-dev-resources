@@ -81,6 +81,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 | Tool | Description | Link |
 |---|---|---|
 | Ollama | Run large language models locally | [GitHub](https://github.com/ollama/ollama) |
+| NeoMundi Measurement MCP | Inspect the measurements and provenance of an existing AI response from an MCP client | [GitHub](https://github.com/neomundi-io/neomundi-measurement-mcp) |
 | LangChain | Framework for developing LLM applications | [GitHub](https://github.com/langchain-ai/langchain) |
 | Langflow | Visual builder for AI workflows | [GitHub](https://github.com/langflow-ai/langflow) |
 | Open WebUI | Self-hosted AI interface | [GitHub](https://github.com/open-webui/open-webui) |
