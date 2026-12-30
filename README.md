@@ -227,6 +227,7 @@ A curated collection of AI tools, agents, developer utilities, automation framew
 | ResourceBoy | Design resources | [Website](https://resourceboy.com/) |
 | Scribd Downloader | Third-party download website | [Website](https://scribd.vdownloaders.com/) |
 | MyInstants Bangladesh | Sound buttons | [Website](https://www.myinstants.com/en/index/bd/) |
+| web|  web design| [github](https://github.com/Motionsites-AI)|
 
 ## 🎮 Games & Interactive Learning
 
